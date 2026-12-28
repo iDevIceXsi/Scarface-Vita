@@ -32,7 +32,7 @@ Get `Scarface_Vita_1.00_TC.zip` from the **[Releases page](../../releases)**.
 - An image (.iso) of your own disc: the **USA version, SLUS-21111, version 1.00**. Other versions are refused.
 - Windows 10 or 11, 64 bit, with internet for the first run and about **10 GB** free space.
 - A PS Vita or PS TV that runs homebrew, with about **4 GB** free on the memory card.
-- On the Vita: `libshacccg.suprx` in `ur0:data/`.
+- On the Vita: `libshacccg.suprx` in `ur0:data/`. Many homebrew games need it, so you may have it already. If not, the free app [ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D/releases) by Rinnegatamante puts it there for you: install it, start it once, done.
 
 ## Install these two plugins first
 This port was made and tested with **both of them**. Without them it has not been tested, so expect it to run slower.
@@ -44,11 +44,23 @@ This port was made and tested with **both of them**. Without them it has not bee
 
 Huge thanks to both of them. The plugins are not in the download: get them from the links above.
 
+1. Copy `lolita500.skprx` and `CapUnlocker.skprx` to `ur0:tai/` with VitaShell.
+2. Open `ur0:tai/config.txt` and add these two lines right under the line `*KERNEL` that is already there:
+   ```
+   ur0:tai/lolita500.skprx
+   ur0:tai/CapUnlocker.skprx
+   ```
+3. Restart the Vita.
+
+> [!WARNING]
+> **lolita500 is an overclock, and it is always on, in everything you run.** That means more heat and a battery that empties faster, and it is at your own risk. To switch it off, remove its line and restart the Vita.
+
 ## Build it
 1. Unpack the zip to a short place with plain letters, for example `C:\Scarface`. Not the desktop, not OneDrive.
 2. Drop your `.iso` on **DROP YOUR ISO HERE.bat**. If Windows shows a blue window: *More info*, *Run anyway*.
 3. A page opens in your browser. Pick your own four pictures for the bubble, or just press Save for plain ones. Nothing is uploaded. Sizes are below.
 4. Leave it alone until it says **DONE**. That can take from 15 minutes to an hour, depending on your PC. If you stop it, start it again: it goes on where it was.
+5. **Your finished files** are in the new folder `Scarface_Vita`, inside the folder you unpacked: `Scarface.vpk` and the folder `data`. A window with them opens by itself, maybe behind your other windows.
 
 ### Pictures for the bubble
 Any JPG or PNG works, in any size. The tool resizes and crops it, and you can move and zoom it on the page. For the sharpest result use these sizes or larger ones of the same shape:
