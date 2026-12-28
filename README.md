@@ -8,6 +8,18 @@ Port by **TC**
 https://github.com/SandstoneDev/PS2RC
 Community: https://discord.gg/wV8x46ZTDu
 
+## Disclaimer
+**This is an unofficial, free, non-commercial fan project. It is not affiliated with, endorsed by, sponsored by or approved by Radical Entertainment, Sierra Entertainment, Vivendi Games, Activision, Universal, Sony, or any other developer, publisher or rights holder of the game, the film or the consoles.**
+
+- **Credit for the game** belongs to Radical Entertainment, who made it, to Sierra Entertainment and Vivendi Games, who published it, and to everyone who worked on it. Thank you for a great game.
+- **All rights stay with their owners.** Scarface: The World Is Yours, its names, characters, story, art, music and trademarks belong to their respective owners. The names are used here only to say what this tool works with. PlayStation, PS2 and PS Vita are trademarks of Sony Interactive Entertainment.
+- **No game files are included.** This page and the download have no disc image, no game program, no pictures, sounds, music or movies from the game, and no ready-made VPK. It is a build tool plus the port's own code, and it does nothing without your own disc image.
+- **You need your own legal copy.** Use an image of a disc you own, and follow the law where you live. Do not ask here for disc images, VPKs or data folders, and do not post links to them.
+- **Keep what you build to yourself.** The VPK and the data folder are made from your disc. Never share, upload or sell them.
+- **No warranty.** You use this at your own risk.
+
+**Rights holders:** if you have a concern about anything here, please open an issue on this page.
+
 ## How it works
 The tool makes the whole game on your PC **from your own copy**: the game code, the movies, the pictures and the data folder all come from your disc image. The download holds only the build tool and the code of this port.
 
@@ -74,4 +86,4 @@ ux0:data/SCARPS2/iso_meta.bin
 ## Please
 **Never share the VPK or the data folder.** They are made from your disc. This port is free, always: if you paid for it, you were cheated.
 
-This is an unofficial fan project, not connected to or endorsed by the makers or rights holders of the game. The full credits and licences are in the download.
+This is an unofficial fan project: see the [Disclaimer](#disclaimer). The full credits and licences are in the download.
