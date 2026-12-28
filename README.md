@@ -61,6 +61,12 @@ Any JPG or PNG works, in any size. The tool resizes and crops it, and you can mo
 | Loading picture | 960 x 544 |
 
 ## Put it on the Vita
+> [!IMPORTANT]
+> **The folder on the Vita must be named exactly `SCARPS2`.** It is the only place the game looks for its files:
+> ```
+> ux0:data/SCARPS2/
+> ```
+
 1. Install `Scarface.vpk` with VitaShell.
 2. Copy everything **inside** the `data` folder to `ux0:data/SCARPS2/`. It has to look like this:
 
