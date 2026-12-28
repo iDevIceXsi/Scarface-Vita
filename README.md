@@ -8,6 +8,9 @@ Port by **TC**
 https://github.com/SandstoneDev/PS2RC
 Community: https://discord.gg/wV8x46ZTDu
 
+## How it works
+The tool makes the whole game on your PC **from your own copy**: the game code, the movies, the pictures and the data folder all come from your disc image. The download holds only the build tool and the code of this port.
+
 ## Download
 Get `Scarface_Vita_1.00_TC.zip` from the **[Releases page](../../releases)**.
 
@@ -20,8 +23,18 @@ Get `Scarface_Vita_1.00_TC.zip` from the **[Releases page](../../releases)**.
 ## Build it
 1. Unpack the zip to a short place with plain letters, for example `C:\Scarface`. Not the desktop, not OneDrive.
 2. Drop your `.iso` on **DROP YOUR ISO HERE.bat**. If Windows shows a blue window: *More info*, *Run anyway*.
-3. A page opens in your browser. Pick your own four pictures for the bubble, or just press Save for plain ones. Nothing is uploaded.
+3. A page opens in your browser. Pick your own four pictures for the bubble, or just press Save for plain ones. Nothing is uploaded. Sizes are below.
 4. Leave it alone until it says **DONE**. That can take from 15 minutes to an hour, depending on your PC. If you stop it, start it again: it goes on where it was.
+
+### Pictures for the bubble
+Any JPG or PNG works, in any size. The tool resizes and crops it, and you can move and zoom it on the page. For the sharpest result use these sizes or larger ones of the same shape:
+
+| Picture | Best size |
+|---|---|
+| Bubble (shown round) | 128 x 128 |
+| Page background | 840 x 500 |
+| Start button | 280 x 158 |
+| Loading picture | 960 x 544 |
 
 ## Put it on the Vita
 1. Install `Scarface.vpk` with VitaShell.
