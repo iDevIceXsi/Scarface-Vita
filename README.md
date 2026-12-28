@@ -4,7 +4,7 @@ A free tool that builds the game for the PS Vita **from your own PS2 disc**. No 
 
 **100 % free, always. No money and no donations of any kind are accepted: this is purely a fun project, made for the love of the game.** If anyone asks you to pay for it, it does not come from me.
 
-Port by **TC**
+Port by **TC**, with help from **Claude** (the AI assistant by Anthropic)
 
 **Based on PS2RC by SandstoneDev**
 https://github.com/SandstoneDev/PS2RC
@@ -90,6 +90,15 @@ ux0:data/SCARPS2/iso_meta.bin
 - The tool says **STOPPED** and why. The details are in `Scarface_Vita\work\build.log`.
 - The game stops by itself: look for `ux0:data/SCARPS2/crash.txt`. If the Vita shows its own error screen, there is a file `psp2core...` in `ux0:data/`.
 - Open an [issue](../../issues), say where you were in the game, and attach the `build.log` or `crash.txt`. **Never attach the VPK or anything from the data folder.**
+
+## Credits
+- **TC**: maker of the port. The idea, the direction, the design choices and all testing on the real Vita
+- **Claude**, the AI assistant by [Anthropic](https://www.anthropic.com): helped throughout with the code, bug hunting, speed work, PC testing and these texts. (Anthropic did not make this port and does not endorse it.)
+- **[SandstoneDev](https://github.com/SandstoneDev/PS2RC)**: PS2RC, which this port is based on
+- **teakhanirons** (lolita500) and **GrapheneCt** (CapUnlocker): the two plugins
+- **Radical Entertainment**: the game itself
+
+The full list and the licences are in the download.
 
 ## Please
 **Never share the VPK or the data folder.** They are made from your disc. This port is free, always: if you paid for it, you were cheated.
