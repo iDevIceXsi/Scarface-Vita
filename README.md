@@ -2,6 +2,8 @@
 
 A free tool that builds the game for the PS Vita **from your own PS2 disc**. No game files are included: no game code, pictures, sounds or movies. Everything of the game is made on your PC, from your disc, for you alone.
 
+**100 % free, always. No money and no donations of any kind are accepted: this is purely a fun project, made for the love of the game.** If anyone asks you to pay for it, it does not come from me.
+
 Port by **TC**
 
 **Based on PS2RC by SandstoneDev**
