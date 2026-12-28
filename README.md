@@ -18,7 +18,17 @@ Get `Scarface_Vita_1.00_TC.zip` from the **[Releases page](../../releases)**.
 - An image (.iso) of your own disc: the **USA version, SLUS-21111, version 1.00**. Other versions are refused.
 - Windows 10 or 11, 64 bit, with internet for the first run and about **10 GB** free space.
 - A PS Vita or PS TV that runs homebrew, with about **4 GB** free on the memory card.
-- On the Vita: `libshacccg.suprx` in `ur0:data/`, and the plugins **lolita500** and **CapUnlocker**. The port was made and tested with both. Without them expect it to run slower.
+- On the Vita: `libshacccg.suprx` in `ur0:data/`.
+
+## Install these two plugins first
+This port was made and tested with **both of them**. Without them it has not been tested, so expect it to run slower.
+
+| Plugin | Made by | What it does |
+|---|---|---|
+| **[lolita500](https://github.com/teakhanirons/lolita500)** | **teakhanirons** | runs the CPU at 500 MHz |
+| **[CapUnlocker](https://github.com/GrapheneCt/CapUnlocker)** | **GrapheneCt** | opens the 4th CPU core |
+
+Huge thanks to both of them. The plugins are not in the download: get them from their authors.
 
 ## Build it
 1. Unpack the zip to a short place with plain letters, for example `C:\Scarface`. Not the desktop, not OneDrive.
