@@ -25,10 +25,10 @@ This port was made and tested with **both of them**. Without them it has not bee
 
 | Plugin | Made by | What it does |
 |---|---|---|
-| **[lolita500](https://github.com/teakhanirons/lolita500)** | **teakhanirons** | runs the CPU at 500 MHz |
-| **[CapUnlocker](https://github.com/GrapheneCt/CapUnlocker)** | **GrapheneCt** | opens the 4th CPU core |
+| **[lolita500](https://store.brewology.com/vita/ahomebrew.php?brewid=761)** | **teakhanirons** | runs the CPU at 500 MHz ([source](https://github.com/AuroraWright/lolita500)) |
+| **[CapUnlocker](https://github.com/GrapheneCt/CapUnlocker/releases)** | **GrapheneCt** | opens the 4th CPU core |
 
-Huge thanks to both of them. The plugins are not in the download: get them from their authors.
+Huge thanks to both of them. The plugins are not in the download: get them from the links above.
 
 ## Build it
 1. Unpack the zip to a short place with plain letters, for example `C:\Scarface`. Not the desktop, not OneDrive.
